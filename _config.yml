@@ -1,0 +1,40 @@
+# Site settings — edit these
+title: My Blog
+email: jfvs41@gmail.com
+description: >-
+  The public diary of rolotumazi.
+author: rolotumazi
+
+# URL settings
+# For a user site (repo named <username>.github.io): leave both blank.
+# For a project site (repo named anything else): set baseurl to "/<repo-name>".
+baseurl: ""
+url: "https://rolotumazi.github.io"
+
+# Social
+github_username: rolotumazi
+# twitter_username:
+
+# Build
+theme: minima
+markdown: kramdown
+permalink: /:year/:month/:day/:title/
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Minima-specific
+minima:
+  skin: auto   # auto | classic | dark | solarized | solarized-dark
+  social_links:
+    - { platform: github, user_url: "https://github.com/rolotumazi" }
+
+# Exclude from the built site
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor/
+  - .bundle/
