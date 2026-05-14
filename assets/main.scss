@@ -1,0 +1,27 @@
+---
+# Front matter required so Jekyll processes this through SCSS.
+---
+@charset "utf-8";
+
+@import "minima";
+
+// Tagline rendered by _includes/header.html beside the site title.
+// Floats next to the title on wide screens; drops below it on mobile.
+.site-tagline {
+  float: left;
+  margin-left: 14px;
+  line-height: 54px;
+  font-style: italic;
+  font-size: 1rem;
+  color: #828282;
+}
+
+@media screen and (max-width: 600px) {
+  .site-tagline {
+    float: none;
+    clear: left;
+    display: block;
+    margin: -10px 0 8px;
+    line-height: 1.4;
+  }
+}
